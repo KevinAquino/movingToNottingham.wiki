@@ -21,3 +21,5 @@ Bookings, viewings, how does it all work?
 
 ## Places to stay
 General advice collected from everyone.
+
+I also have a specific section on moving to the SPMIC..
