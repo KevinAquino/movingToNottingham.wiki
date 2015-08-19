@@ -1,6 +1,6 @@
-Welcome to the movingToNottingham wiki!
+Hiya there!
 
-I thought I would create this wiki page to inform new arrivals from outside the university on what to do.
+I thought I would create this wiki page to inform new arrivals from outside the university (and country) on how to deal with the ins and outs of moving to Nottingham. Thanks to Lauren Gascoyne who suggested I write it!
 
 ## Getting here
 
