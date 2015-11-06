@@ -25,19 +25,15 @@ Before you fly you will most likely need to have your visa approved, home office
 
 For more information see [uk visa government website](https://www.gov.uk/apply-uk-visa)
 
-## Now that I am here what do i do?
+## Once you are here
+Getting settled into a new place always takes some time and here are some steps and pages to help new people to Nottingham and the UK. 
 
+To get anywhere you need a permanent address. By anywhere I mean - National Insurance number (work will organise this, liaise with them), bank account, mobile phone contracts and things from these. The following pages will hopefully be of use to new people here!
 
+1. [Renting](https://github.com/KevinAquino/movingToNottingham/wiki/Renting-in-Nottingham)
+2. [Bank Accounts](https://github.com/KevinAquino/movingToNottingham/wiki/Bank-accounts)
 
-Advice on places to stay ..
-buses & trams - how to use them!
-
-## First few days
-
-What you can expect?
-Bookings, viewings, how does it all work?
-
-## Places to stay
-General advice collected from everyone.
-
-I also have a specific section on moving to the SPMIC..
+Some additional 
+1. [Coffee](https://github.com/KevinAquino/movingToNottingham/wiki/Coffee)
+2. [Places to eat and drink](https://github.com/KevinAquino/movingToNottingham/wiki/Places-to-eat-and-drink)
+3. Public transport.
