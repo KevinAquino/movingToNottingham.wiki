@@ -21,6 +21,8 @@ Before you fly you will most likely need to have your visa approved, home office
 
 3. The second stage of the VISA process is highly variable, it can take 1-4 weeks. You can pay for a quicker decision, and push the 2 month mark.
 
+4. The ability of your spouse/partner to work in the UK depends on your visa and the rules to dependent visas. If you need a question answered I strongly suggest sending them an email, it is much cheaper than the call option.
+
 For more information see [uk visa government website](https://www.gov.uk/apply-uk-visa)
 
 ## Now that I am here what do i do?
