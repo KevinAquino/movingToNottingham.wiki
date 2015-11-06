@@ -17,8 +17,6 @@ buses & trams - how to use them!
 What you can expect?
 Bookings, viewings, how does it all work?
 
-## Bank accounts
-
 ## Places to stay
 General advice collected from everyone.
 
