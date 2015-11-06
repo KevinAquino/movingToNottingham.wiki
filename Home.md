@@ -27,6 +27,8 @@ For more information see [uk visa government website](https://www.gov.uk/apply-u
 
 ## Now that I am here what do i do?
 
+
+
 Advice on places to stay ..
 buses & trams - how to use them!
 
