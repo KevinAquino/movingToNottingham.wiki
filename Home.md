@@ -4,8 +4,16 @@ I thought I would create this wiki page to inform new arrivals from outside the 
 
 ## Getting here
 
-Visas
-Plane tickets
+For internationals (specifically those outside of the UK and Europe) most will fly into London Heathrow and head to Nottingham from there. The trains from London St Pancras to Nottingham are very frequent and very nice. If you book well in advance you can grab a cheap rail ticket, and even first class is cheap and I would recommend this if you have a few suitcases to bring with you.
+
+Here is a great website to book these tickets:
+http://www.eastmidlandstrains.co.uk
+
+To grab these trains, you will need to catch the Heathrow express to Kings Cross / London St. Pancras, then head to the East midlands trains.
+
+## Work visas
+
+Before you fly you will most likely need to have your visa approved, home office recommends not entering the country (or even leaving your country that you applying from) until you have the VISA accepted. Unfortunately advice on which visas to get, and conditions for spouses and families are different depending on your visa. 
 
 ## Now that I am here what do i do?
 
