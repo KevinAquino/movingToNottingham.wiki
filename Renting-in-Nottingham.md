@@ -2,6 +2,8 @@
 
 ## Areas
 
+
+
 ## Websites to search
 
 ## Tips and tricks
@@ -10,4 +12,8 @@
 
 # Once you've moved in..
 
-## Bills that you have to pay
+## Essential bills that you have to pay
+
+1. Council Tax
+2. Electricity
+3. Water
