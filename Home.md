@@ -33,7 +33,8 @@ To get anywhere you need a permanent address. By anywhere I mean - National Insu
 1. [Renting](https://github.com/KevinAquino/movingToNottingham/wiki/Renting-in-Nottingham)
 2. [Bank Accounts](https://github.com/KevinAquino/movingToNottingham/wiki/Bank-accounts)
 
-Some additional 
+# Some additional things that might be helpful to all.
+
 1. [Coffee](https://github.com/KevinAquino/movingToNottingham/wiki/Coffee)
 2. [Places to eat and drink](https://github.com/KevinAquino/movingToNottingham/wiki/Places-to-eat-and-drink)
 3. Public transport.
